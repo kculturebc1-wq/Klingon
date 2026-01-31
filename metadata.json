@@ -1,0 +1,7 @@
+{
+  "name": "Qapla' Academy: Klingon Tactical Linguistics",
+  "description": "A high-immersion Klingon language learning app styled as a tactical Bird-of-Prey interface. Master the language of warriors with honor.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
